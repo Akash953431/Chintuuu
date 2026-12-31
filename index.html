@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Chintuuu 💖 | Happy New Year 2027</title>
+<style>
+:root{--pink:#ff6fae;--rose:#ff3f88;--violet:#8b5cf6;--cream:#fff3fa}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;color:var(--cream);font-family:Georgia,'Times New Roman',serif;overflow-x:hidden;background:radial-gradient(ellipse at 50% 15%,#48245f 0%,#1b1038 48%,#090819 100%);text-align:center}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(circle at 20% 30%,#ff72b31a 0 2px,transparent 3px),radial-gradient(circle at 80% 60%,#fff8 0 1px,transparent 2px);background-size:70px 90px,110px 120px;animation:twinkle 4s infinite alternate}
+@keyframes twinkle{to{opacity:.45}}
+main{width:min(900px,92%);margin:auto;padding:45px 0 32px;position:relative}
+.kicker{letter-spacing:4px;text-transform:uppercase;font:12px Arial,sans-serif;color:#ffb6d7}
+h1{font-size:clamp(2.6rem,9vw,5.8rem);line-height:1.05;margin:18px 0 8px;color:#ff9ac9;text-shadow:0 0 15px #ff4b9b,0 0 40px #a34bff;font-weight:normal}
+.name{font-style:italic;color:#fff;text-shadow:0 0 18px #ff7eb7}
+.subtitle{font-size:clamp(1rem,3vw,1.35rem);color:#ffd5e9;margin:18px auto 28px}
+.glass{background:#ffffff0b;border:1px solid #ff8cc75a;border-radius:24px;box-shadow:0 0 30px #d43c8020,inset 0 0 25px #ffffff08;backdrop-filter:blur(8px)}
+.countdown{padding:20px 16px;margin:24px auto;max-width:580px}
+.countdown h2{font:15px Arial,sans-serif;letter-spacing:2px;color:#ffc5df;margin:0 0 15px}
+#timer{display:flex;justify-content:center;gap:clamp(10px,4vw,30px);font-family:Arial,sans-serif}
+.unit strong{display:block;font-size:clamp(1.8rem,6vw,3rem);color:#fff;text-shadow:0 0 15px #ff5da7}
+.unit span{font-size:11px;letter-spacing:1px;color:#ffb8d9;text-transform:uppercase}
+.envelope-wrap{margin:28px auto;max-width:620px;padding:22px}
+.envelope{border:0;cursor:pointer;background:linear-gradient(135deg,#ff8ebc,#df4c93);color:#45102b;border-radius:18px;padding:25px 18px;width:100%;font: bold 1.2rem Arial,sans-serif;box-shadow:0 0 25px #ff5aa566;transition:transform .2s}
+.envelope:hover{transform:translateY(-3px) scale(1.01)}
+.envelope .heart{font-size:2.5rem;display:block;margin-bottom:8px}
+.letter{display:none;text-align:left;line-height:1.8;margin-top:18px;padding:22px;border-radius:16px;background:#fff0f8;color:#5c2142;font-size:1.05rem;animation:fade .5s}
+.letter.show{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+.letter h3{text-align:center;color:#d6337b;font-size:1.6rem}
+.btn{cursor:pointer;border:1px solid #ff9dca;background:#ffffff0d;color:#ffe1f0;padding:12px 18px;border-radius:30px;margin:7px;font:14px Arial,sans-serif}
+footer{color:#dca8c7;font-size:13px;margin-top:26px}
+.heartfloat{position:fixed;bottom:-30px;color:#ff75b7;opacity:.6;pointer-events:none;animation:rise linear forwards}
+@keyframes rise{to{transform:translateY(-110vh) rotate(25deg);opacity:0}}
+@media(max-width:480px){main{padding-top:32px}.countdown{padding:18px 8px}.letter{padding:16px}}
+</style>
+</head>
+<body>
+<main>
+  <div class="kicker">A tiny surprise made just for you ✨</div>
+  <h1>Happy New Year<br><span class="name">Chintuuu 💗</span></h1>
+  <p class="subtitle">A new year, and one more reason to be grateful for you.</p>
+
+  <section class="countdown glass">
+    <h2 id="countTitle">COUNTING DOWN TO 2027</h2>
+    <div id="timer">
+      <div class="unit"><strong id="days">00</strong><span>Days</span></div>
+      <div class="unit"><strong id="hours">00</strong><span>Hours</span></div>
+      <div class="unit"><strong id="minutes">00</strong><span>Minutes</span></div>
+      <div class="unit"><strong id="seconds">00</strong><span>Seconds</span></div>
+    </div>
+  </section>
+
+  <section class="envelope-wrap glass">
+    <button class="envelope" id="openLetter" aria-expanded="false">
+      <span class="heart">💌</span>
+      Tap to open your New Year letter
+    </button>
+    <article class="letter" id="letter">
+      <h3>Dear Chintuuu, 💕</h3>
+      <p>Happy New Year, my favorite person!</p>
+      <p>Thank you for making ordinary moments feel special. I hope this year brings you so much happiness, peaceful days, big smiles, and beautiful memories.</p>
+      <p>No matter what this new year brings, I’m cheering for you and wishing the very best for you. May we keep sharing laughs, little moments, and reasons to smile.</p>
+      <p>Here’s to a fresh year and lots of lovely memories ahead. You’re a very special part of my world. ❤️</p>
+      <p style="text-align:right;font-style:italic">With lots of love,<br>Your favorite person 💖</p>
+    </article>
+  </section>
+
+  <div>
+    <button class="btn" id="hearts">Send some hearts 💞</button>
+    <button class="btn" id="fireworks">Make a little sparkle ✨</button>
+  </div>
+  <footer>Made with love, just for Chintuuu • 2027 🌙</footer>
+</main>
+<script>
+const target = new Date("2027-01-01T00:00:00+05:30").getTime();
+function tick(){
+  let diff=target-Date.now();
+  if(diff<=0){document.getElementById("countTitle").textContent="HAPPY NEW YEAR 2027 🎉";diff=0;}
+  const d=Math.floor(diff/86400000),h=Math.floor(diff%86400000/3600000),m=Math.floor(diff%3600000/60000),s=Math.floor(diff%60000/1000);
+  [["days",d],["hours",h],["minutes",m],["seconds",s]].forEach(([id,n])=>document.getElementById(id).textContent=String(n).padStart(2,"0"));
+}
+tick();setInterval(tick,1000);
+document.getElementById("openLetter").addEventListener("click",()=>{
+  const letter=document.getElementById("letter"),opened=letter.classList.toggle("show");
+  document.getElementById("openLetter").setAttribute("aria-expanded",opened);
+  document.getElementById("openLetter").innerHTML=opened?'<span class="heart">💖</span>Your special letter is open':'<span class="heart">💌</span>Tap to open your New Year letter';
+});
+function floatHearts(count=16){
+ for(let i=0;i<count;i++){const el=document.createElement("div");el.className="heartfloat";el.textContent=["💗","💕","💖","✨"][Math.floor(Math.random()*4)];el.style.left=Math.random()*100+"vw";el.style.animationDuration=(4+Math.random()*5)+"s";el.style.fontSize=(15+Math.random()*22)+"px";document.body.appendChild(el);setTimeout(()=>el.remove(),9500);}
+}
+document.getElementById("hearts").addEventListener("click",()=>floatHearts(24));
+document.getElementById("fireworks").addEventListener("click",()=>{floatHearts(35);});
+setInterval(()=>floatHearts(3),2500);
+</script>
+</body>
+</html>
